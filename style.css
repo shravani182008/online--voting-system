@@ -8,7 +8,7 @@ html,body{
   height:100%;
   margin:0;
   font-family:"Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  background:url("C:/Users/go.p/OneDrive/Desktop/online voting system - Copy/tranquil-mountain-lake_957244-30543.jpg") no-repeat center center fixed;
+  background:url("https://github.com/shravani182008/online--voting-system/blob/main/tranquil-mountain-lake_957244-30543.jpg?raw=true") no-repeat center center fixed;
   background-size:cover;
   color:var(--accent-dark);
 }
@@ -163,3 +163,4 @@ form button{margin-top:8px;}
   font-weight:bold;
   text-align:center;
 }
+
